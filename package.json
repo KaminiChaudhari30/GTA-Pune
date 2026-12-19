@@ -1,0 +1,22 @@
+{
+  "name": "gta-pune",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Browser-based top-down open-world hustle game set in Pune (prototype working title; 2D MVP, planned 3D migration).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}
